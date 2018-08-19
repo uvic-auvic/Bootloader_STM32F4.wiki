@@ -1,3 +1,3 @@
 Bootloader_STM32F4
 
-Website: [AUVIC](auvic.ca)
+Website: [AUVIC](http://www.auvic.ca)
