@@ -1,6 +1,6 @@
 # Instructions to setup Eclipse
 
-This guide explains how to setup a project using System Workbench for both the bootloader code and the app code. Some configurations are common and some are different for the two. In this guide, bootloader refers to the section of code that is responsible for programming the flash. App refers to the actual program that is to be run during normal operation.
+This guide explains how to setup a project using System Workbench for both the bootloader code and the app code. Some configurations are common and some are different for the two. In this guide, bootloader refers to the section of code that is responsible for programming the flash. App refers to the actual program that is to be run during normal operation. Sample app project can be found [here](https://github.com/uvic-auvic/Bootloader_STM32F4/tree/master/Sample%20Application%20Project).
 
 ## Common Configuration
 1. Determine a starting address for the app sector. For now, 0x08008000 is used as the app start address. This is should sufficient unless the bootloader program gets too big. Bootloader start address should be the flash start address. This is 0x08000000 for our STM MCUs.
