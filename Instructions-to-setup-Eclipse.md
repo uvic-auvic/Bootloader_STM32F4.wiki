@@ -15,7 +15,13 @@ This guide explains how to setup a project using System Workbench for both the b
 
 1. The **LinkerScript.ld** file needs to be changed to reflect the size of the bootloader sector. In this configuration, the bootloader uses the first 2 sectors which occupy memory locations **0x08000000** to **0x08007FFF**. By default, the bootloader sector(ROM) start address should be **0x08000000**. Change the size to **0x8000**.
 
-## App Specific Configuration
-1. The **LinkerScript.ld** file needs to be changed to reflect the size and start address of the app sector. The app occupies all sectors after the bootloader (sector 2 and greater). Change the app(ROM) start address to **0x080008000** and the size to **0x78000**.
+[[images/Bootloader Linker Script.PNG]]
 
-2. The **system_stm32f4xx.c** file needs to be changed to adjust the vector table offset. Find the define **VECT_TAB_OFFSET**. Changes this to the offset of the app start address from the flash start address which is **0x00008000**.
+## App Specific Configuration
+1. The **LinkerScript.ld** file needs to be changed to reflect the size and start address of the app sector. The app occupies all sectors after the bootloader (sector 2 and greater). Change the app(ROM) start address to **0x08008000** and the size to **0x78000**.
+
+[[images/App Linker Script.PNG]]
+
+2. The **system_stm32f4xx.c** file needs to be changed to adjust the vector table offset. Find the define **VECT_TAB_OFFSET** in the file. Changes this to the offset of the app start address from the flash start address which is **0x00008000**.
+
+[[images/App vector table offset annotated.png]]
