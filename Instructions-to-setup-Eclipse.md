@@ -7,7 +7,7 @@ This guide explains how to setup a project using System Workbench for both the b
 
 2. Start a new C project and follow normal procedure for creating a new project. Once complete, verify that the blank project builds without errors.
 
-3. Right click on the project in **Project Explorer**, then click **Properties**. Browse to **C/C++ Build -> Settings** section and the **Tool Settings** tab. Click **MCU GCC Linker -> Miscellaneous**. Under other options, add the linker argument "**-nmagic**". This ensures that only the sectors that the code uses is erased instead of the entire flash.
+3. Right click on the project in **Project Explorer**, then click **Properties**. Browse to **C/C++ Build -> Settings** section and the **Tool Settings** tab. Click **MCU GCC Linker -> Miscellaneous**. Under other options, add the linker argument "**--nmagic**". This ensures that only the sectors that the code uses is erased instead of the entire flash.
 
 [[images/Linker Arguments Annotated.PNG]]
 
