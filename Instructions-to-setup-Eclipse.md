@@ -22,6 +22,6 @@ This guide explains how to setup a project using System Workbench for both the b
 
 [[images/App Linker Script.PNG]]
 
-2. The **system_stm32f4xx.c** file needs to be changed to adjust the vector table offset. Find the define **VECT_TAB_OFFSET** in the file. Changes this to the offset of the app start address from the flash start address which is **0x00008000**.
+2. The **system_stm32f4xx.c** file needs to be changed to adjust the vector table offset. Find the define **VECT_TAB_OFFSET** in the file. Change this to the offset of the app start address from the flash start address which is **0x00008000**.
 
 [[images/App vector table offset annotated.png]]
